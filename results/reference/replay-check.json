@@ -1,0 +1,56 @@
+[
+  {
+    "example": "balanced",
+    "precision": 0.08,
+    "seed": 0,
+    "identical": true
+  },
+  {
+    "example": "balanced",
+    "precision": 0.04,
+    "seed": 0,
+    "identical": true
+  },
+  {
+    "example": "balanced",
+    "precision": 0.02,
+    "seed": 0,
+    "identical": true
+  },
+  {
+    "example": "unequal",
+    "precision": 0.08,
+    "seed": 0,
+    "identical": true
+  },
+  {
+    "example": "unequal",
+    "precision": 0.04,
+    "seed": 0,
+    "identical": true
+  },
+  {
+    "example": "unequal",
+    "precision": 0.02,
+    "seed": 0,
+    "identical": true
+  },
+  {
+    "example": "minority",
+    "precision": 0.08,
+    "seed": 0,
+    "identical": true
+  },
+  {
+    "example": "minority",
+    "precision": 0.04,
+    "seed": 0,
+    "identical": true
+  },
+  {
+    "example": "minority",
+    "precision": 0.02,
+    "seed": 0,
+    "identical": true
+  }
+]

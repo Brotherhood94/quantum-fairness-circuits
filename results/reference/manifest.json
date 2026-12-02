@@ -1,0 +1,33 @@
+{
+  "config_path": "experiments/config_uniform_records.json",
+  "config_sha256": "0dc35039de5761ef1147ecca7d1e621b271b7c500744824d0845da4c2bcfc97d",
+  "execution_sha256": "277f2ce87a1e8ed4ba57fef5663ea3fc5ea37c68ff194f959b12d5ae0d926350",
+  "datasets_sha256": "66dc04f1dafc0d2e402860c7b8c87faf71d3640020c267b5f739056fb47bd453",
+  "python": "3.12.11",
+  "platform": "macOS-26.3-x86_64-i386-64bit",
+  "versions": {
+    "qiskit": "2.5.2",
+    "qiskit-algorithms": "0.4.0",
+    "numpy": "2.3.1",
+    "scipy": "1.16.0",
+    "fairlearn": "0.12.0",
+    "matplotlib": "3.10.5"
+  },
+  "implementation_sha256": {
+    "qfair/__init__.py": "baacda8cd18668473b1ef5878c86dfa6ea669c366193190ff364a7e0b4bfd294",
+    "qfair/circuits.py": "ae9d7bf7ce46e7612401fb98ea1f83f4b0cd3738946d540507c4933fe9d19e1f",
+    "qfair/estimation.py": "e989e42df17be1938a4301bf4dfab1c32c3586438ff6a6a8e9c3598bb52a3764",
+    "qfair/simulation.py": "0ec34a34e2fb582d7358d98331e96c289118dec453169eccd7ecccabc6eef7bc",
+    "experiments/datasets.py": "3820bbaf44e4d87df92b48caff84f29ff923be7c93bf73b0ce989933e1203540",
+    "experiments/edge_cases.py": "957d9a03b087125308185b15eeed573607d35977ffa94e6cbe942a8a1eb2cf25",
+    "experiments/run_validation.py": "f520e43d4499a55ed752d2f0e3ef3a4550297d80d29516d7796f54f93293cd52",
+    "scripts/check_reproducibility.py": "52e418adabc14d98736bc7b3621d756a0aa1218cdb58778b619ea2bb66d078c2",
+    "scripts/check_uniform_records.py": "60d6ecf27ce20570d681a0500cfad9deaa979d5c2b10c72bc5f1470bae9db1ce",
+    "requirements.lock": "9a198472950746e37acc705ac2f6a8d8204e75fd5d365a58528afc4e2c0f648d"
+  },
+  "planned_reports": 270,
+  "rejected_reports": 0,
+  "runs": 270,
+  "event_estimates": 3240,
+  "confidence": "joint across 12 events within each run; not a familywise guarantee over all runs"
+}

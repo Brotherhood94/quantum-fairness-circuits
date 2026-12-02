@@ -1,0 +1,584 @@
+{
+  "balanced": {
+    "probabilities": {
+      "a0": {
+        "value": 0.5,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "status": "ok"
+      },
+      "a0_h1": {
+        "value": 0.25,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "status": "ok"
+      },
+      "a0_y0": {
+        "value": 0.25,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "status": "ok"
+      },
+      "a0_y0_h1": {
+        "value": 0.125,
+        "interval": [
+          0.125,
+          0.125
+        ],
+        "status": "ok"
+      },
+      "a0_y1": {
+        "value": 0.25,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "status": "ok"
+      },
+      "a0_y1_h1": {
+        "value": 0.125,
+        "interval": [
+          0.125,
+          0.125
+        ],
+        "status": "ok"
+      },
+      "a1": {
+        "value": 0.5,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "status": "ok"
+      },
+      "a1_h1": {
+        "value": 0.25,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "status": "ok"
+      },
+      "a1_y0": {
+        "value": 0.25,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "status": "ok"
+      },
+      "a1_y0_h1": {
+        "value": 0.125,
+        "interval": [
+          0.125,
+          0.125
+        ],
+        "status": "ok"
+      },
+      "a1_y1": {
+        "value": 0.25,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "status": "ok"
+      },
+      "a1_y1_h1": {
+        "value": 0.125,
+        "interval": [
+          0.125,
+          0.125
+        ],
+        "status": "ok"
+      }
+    },
+    "metrics": {
+      "s0": {
+        "value": 0.5,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "status": "ok"
+      },
+      "s1": {
+        "value": 0.5,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "status": "ok"
+      },
+      "t0": {
+        "value": 0.5,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "status": "ok"
+      },
+      "t1": {
+        "value": 0.5,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "status": "ok"
+      },
+      "f0": {
+        "value": 0.5,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "status": "ok"
+      },
+      "f1": {
+        "value": 0.5,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "status": "ok"
+      },
+      "dp_difference": {
+        "value": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "status": "ok"
+      },
+      "dp_ratio": {
+        "value": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "status": "ok"
+      },
+      "eop_difference": {
+        "value": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "status": "ok"
+      },
+      "eo_difference": {
+        "value": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "status": "ok"
+      }
+    },
+    "fairlearn": {
+      "dp_difference": 0.0,
+      "dp_ratio": 1.0,
+      "eo_difference": 0.0,
+      "eop_difference": 0.0
+    },
+    "fairlearn_group_tprs": [
+      0.5,
+      0.5
+    ],
+    "fairlearn_uses_sample_weights": false,
+    "max_statevector_residual": 2.3314683517128287e-15
+  },
+  "unequal": {
+    "probabilities": {
+      "a0": {
+        "value": 0.5,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "status": "ok"
+      },
+      "a0_h1": {
+        "value": 0.25,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "status": "ok"
+      },
+      "a0_y0": {
+        "value": 0.25,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "status": "ok"
+      },
+      "a0_y0_h1": {
+        "value": 0.0625,
+        "interval": [
+          0.0625,
+          0.0625
+        ],
+        "status": "ok"
+      },
+      "a0_y1": {
+        "value": 0.25,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "status": "ok"
+      },
+      "a0_y1_h1": {
+        "value": 0.1875,
+        "interval": [
+          0.1875,
+          0.1875
+        ],
+        "status": "ok"
+      },
+      "a1": {
+        "value": 0.5,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "status": "ok"
+      },
+      "a1_h1": {
+        "value": 0.3125,
+        "interval": [
+          0.3125,
+          0.3125
+        ],
+        "status": "ok"
+      },
+      "a1_y0": {
+        "value": 0.25,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "status": "ok"
+      },
+      "a1_y0_h1": {
+        "value": 0.1875,
+        "interval": [
+          0.1875,
+          0.1875
+        ],
+        "status": "ok"
+      },
+      "a1_y1": {
+        "value": 0.25,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "status": "ok"
+      },
+      "a1_y1_h1": {
+        "value": 0.125,
+        "interval": [
+          0.125,
+          0.125
+        ],
+        "status": "ok"
+      }
+    },
+    "metrics": {
+      "s0": {
+        "value": 0.5,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "status": "ok"
+      },
+      "s1": {
+        "value": 0.625,
+        "interval": [
+          0.625,
+          0.625
+        ],
+        "status": "ok"
+      },
+      "t0": {
+        "value": 0.75,
+        "interval": [
+          0.75,
+          0.75
+        ],
+        "status": "ok"
+      },
+      "t1": {
+        "value": 0.5,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "status": "ok"
+      },
+      "f0": {
+        "value": 0.25,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "status": "ok"
+      },
+      "f1": {
+        "value": 0.75,
+        "interval": [
+          0.75,
+          0.75
+        ],
+        "status": "ok"
+      },
+      "dp_difference": {
+        "value": 0.125,
+        "interval": [
+          0.125,
+          0.125
+        ],
+        "status": "ok"
+      },
+      "dp_ratio": {
+        "value": 0.8,
+        "interval": [
+          0.8,
+          0.8
+        ],
+        "status": "ok"
+      },
+      "eop_difference": {
+        "value": 0.25,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "status": "ok"
+      },
+      "eo_difference": {
+        "value": 0.5,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "status": "ok"
+      }
+    },
+    "fairlearn": {
+      "dp_difference": 0.125,
+      "dp_ratio": 0.8,
+      "eo_difference": 0.5,
+      "eop_difference": 0.25
+    },
+    "fairlearn_group_tprs": [
+      0.75,
+      0.5
+    ],
+    "fairlearn_uses_sample_weights": false,
+    "max_statevector_residual": 7.51620987671231e-14
+  },
+  "minority": {
+    "probabilities": {
+      "a0": {
+        "value": 0.90625,
+        "interval": [
+          0.90625,
+          0.90625
+        ],
+        "status": "ok"
+      },
+      "a0_h1": {
+        "value": 0.453125,
+        "interval": [
+          0.453125,
+          0.453125
+        ],
+        "status": "ok"
+      },
+      "a0_y0": {
+        "value": 0.453125,
+        "interval": [
+          0.453125,
+          0.453125
+        ],
+        "status": "ok"
+      },
+      "a0_y0_h1": {
+        "value": 0.09375,
+        "interval": [
+          0.09375,
+          0.09375
+        ],
+        "status": "ok"
+      },
+      "a0_y1": {
+        "value": 0.453125,
+        "interval": [
+          0.453125,
+          0.453125
+        ],
+        "status": "ok"
+      },
+      "a0_y1_h1": {
+        "value": 0.359375,
+        "interval": [
+          0.359375,
+          0.359375
+        ],
+        "status": "ok"
+      },
+      "a1": {
+        "value": 0.09375,
+        "interval": [
+          0.09375,
+          0.09375
+        ],
+        "status": "ok"
+      },
+      "a1_h1": {
+        "value": 0.03125,
+        "interval": [
+          0.03125,
+          0.03125
+        ],
+        "status": "ok"
+      },
+      "a1_y0": {
+        "value": 0.03125,
+        "interval": [
+          0.03125,
+          0.03125
+        ],
+        "status": "ok"
+      },
+      "a1_y0_h1": {
+        "value": 0.015625,
+        "interval": [
+          0.015625,
+          0.015625
+        ],
+        "status": "ok"
+      },
+      "a1_y1": {
+        "value": 0.0625,
+        "interval": [
+          0.0625,
+          0.0625
+        ],
+        "status": "ok"
+      },
+      "a1_y1_h1": {
+        "value": 0.015625,
+        "interval": [
+          0.015625,
+          0.015625
+        ],
+        "status": "ok"
+      }
+    },
+    "metrics": {
+      "s0": {
+        "value": 0.5,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "status": "ok"
+      },
+      "s1": {
+        "value": 0.3333333333333333,
+        "interval": [
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "status": "ok"
+      },
+      "t0": {
+        "value": 0.7931034482758621,
+        "interval": [
+          0.7931034482758621,
+          0.7931034482758621
+        ],
+        "status": "ok"
+      },
+      "t1": {
+        "value": 0.25,
+        "interval": [
+          0.25,
+          0.25
+        ],
+        "status": "ok"
+      },
+      "f0": {
+        "value": 0.20689655172413793,
+        "interval": [
+          0.20689655172413793,
+          0.20689655172413793
+        ],
+        "status": "ok"
+      },
+      "f1": {
+        "value": 0.5,
+        "interval": [
+          0.5,
+          0.5
+        ],
+        "status": "ok"
+      },
+      "dp_difference": {
+        "value": 0.16666666666666669,
+        "interval": [
+          0.16666666666666669,
+          0.16666666666666669
+        ],
+        "status": "ok"
+      },
+      "dp_ratio": {
+        "value": 0.6666666666666666,
+        "interval": [
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        "status": "ok"
+      },
+      "eop_difference": {
+        "value": 0.5431034482758621,
+        "interval": [
+          0.5431034482758621,
+          0.5431034482758621
+        ],
+        "status": "ok"
+      },
+      "eo_difference": {
+        "value": 0.5431034482758621,
+        "interval": [
+          0.5431034482758621,
+          0.5431034482758621
+        ],
+        "status": "ok"
+      }
+    },
+    "fairlearn": {
+      "dp_difference": 0.16666666666666669,
+      "dp_ratio": 0.6666666666666666,
+      "eo_difference": 0.5431034482758621,
+      "eop_difference": 0.5431034482758621
+    },
+    "fairlearn_group_tprs": [
+      0.7931034482758621,
+      0.25
+    ],
+    "fairlearn_uses_sample_weights": false,
+    "max_statevector_residual": 6.530331830845171e-13
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "planned_reports": 270,
+  "accepted_reports": 270,
+  "rejected_reports": 0,
+  "event_estimates": 3240,
+  "event_intervals_covered": 3240,
+  "joint_reports_covered": 270,
+  "metric_outputs_available": 1080,
+  "metric_intervals_covered": 1080,
+  "total_shots": 87228416,
+  "total_preparation_and_inverse_calls": 370442240,
+  "maximum_power": 9,
+  "identical_seed_zero_replays": 9,
+  "fingerprints_match": true,
+  "audit_script_sha256": "f287743fb4f5863216fdb65f0b71b2eb0de741d370612d8fc4c5d9220d965f14"
+}
